@@ -32,16 +32,3 @@
 
 ***
 
-## Run Hypetrigger Companion from the shortcut in the Start Menu, you will now see a new icon appear in your task tray that looks similar to the Hypetrigger icon.
-
-[![](https://i.postimg.cc/htP9dWLF/HTC-5.png)](https://postimg.cc/RNy3kYpG)
-
-***
-
-## Right-click the Hypetrigger Companion icon and go to the "Assign Trigger Key" submenu, then select your desired Trigger Key from the various submenus. The keys are organised into categories to make it easy.
-
-[![](https://i.postimg.cc/X7DvQRM6/HTC-6.png)](https://postimg.cc/3dm7wbJt)
-
-***
-
-## Test that Hypetrigger Companion is working. You can do this by pressing the assigned Trigger Key and looking for the Hypetrigger logo on your screen, the logo will appear for about 2 seconds.
