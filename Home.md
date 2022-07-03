@@ -9,3 +9,4 @@ This page is an index where you can jump to the part of the instructions you wan
 
 
 ## INDEX:
+[Detailed Install Instructions](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Detailed-Install-Instructions)
