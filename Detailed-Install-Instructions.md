@@ -2,7 +2,7 @@
 
 ## 1. Run the installer and follow the prompts to install the program.
 
-### 1.1 Run the installer and read the license agreement, click the "I Agree" button at the bottom if you accept the terms.
+### 1.1. Run the installer and read the license agreement, click the "I Agree" button at the bottom if you accept the terms.
 
 [![](https://i.postimg.cc/KcHJJG55/1.png)](https://postimg.cc/t7F3gHw1)
 
