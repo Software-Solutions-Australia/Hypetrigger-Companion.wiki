@@ -1,4 +1,4 @@
-# INSTALL INSTRUCTIONS:
+# DETAILED INSTALL INSTRUCTIONS:
 
 ## 1. Run the installer and follow the prompts to install the program.
 
