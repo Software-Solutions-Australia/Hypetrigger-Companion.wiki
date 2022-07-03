@@ -10,6 +10,7 @@ This page is an index where you can jump to the part of the instructions you wan
 ***
 
 ## INDEX:
-[Detailed Install Instructions](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Detailed-Install-Instructions)
+1.1. [Detailed Install Instructions](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Detailed-Install-Instructions)
+1.2. [Installer Troubleshooting](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Detailed-Install-Instructions#installer-troubleshooting)
 
 ***
