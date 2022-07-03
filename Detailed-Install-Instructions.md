@@ -8,7 +8,7 @@
 
 ***
 
-### 1.2. Choose if you want the ReadMe to be placed in the installation folder, if you do simply click the "Next" button at the bottom, if not you can deselect the "ReadMe (recommended)" checkbox. The ReadMe could be useful to have in case you need it and don't have internet access. The ReadMe only uses about 8kb of space so there's not really any reason not to have it but the option is there anyway.
+### 1.2. Choose if you want the ReadMe to be placed in the installation folder, if you do simply click the "Next" button at the bottom, if not you can deselect the "ReadMe (recommended)" checkbox. The ReadMe could be useful to have in case you need it and don't have internet access. The ReadMe only uses about 8KB of space so there's not really any reason not to have it but the option is there anyway.
 
 [![](https://i.postimg.cc/nhgXPWPg/2.png)](https://postimg.cc/VJ9sSK1W)
 
