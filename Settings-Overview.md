@@ -14,6 +14,20 @@
 
 ***
 
+## 2. Disabling the Trigger Key.
+
+### 2.1. You can disable the trigger key while leaving Hypetrigger Companion running by right clicking on the task tray icon and selecting the "Disable Hypetrigger Companion" option. This will cause the trigger key to return to it's normal functionality while allowing the other features of Hypetrigger Companion to continue to function as normal. 
+
+[![](https://i.postimg.cc/jdHb0tb0/4.png)](https://postimg.cc/Tp3Sn81C)
+
+***
+
+### 2.2. There will be a tick next to the "Disable Hypetrigger Companion" option when Hypetrigger Companion is disabled. You can then enable the trigger key again by selecting the same option. 
+
+[![](https://i.postimg.cc/wMJdBdRN/5.png)](https://postimg.cc/rR8Hh3Jy)
+
+***
+
 **THIS GUIDE IS A WORK IN PROGRESS AND WILL BE COMPLETED SOON.**
 
 ***
