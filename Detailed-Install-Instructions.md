@@ -34,7 +34,9 @@
 
 # INSTALLER TROUBLESHOOTING:
 
-### If you get an error after clicking the "Install" button the cause could be that you did not run the installer while using an account with administrator privileges, you will need to run the installer with an account with administrator privileges. Another possibility is that Hypetrigger Companion is currently running, you will need to close Hypetrigger Companion and then click the "Retry" button to continue.
+### If you get an error after clicking the "Install" button the cause could be that Hypetrigger Companion is currently running, you will need to close Hypetrigger Companion and then click the "Retry" button to continue. 
+
+### Another possibility is that you did not run the installer while using an account with administrator privileges, you will need to run the installer with an account with administrator privileges.
 
 [![](https://i.postimg.cc/jdvSJjYR/6.png)](https://postimg.cc/WhFvBT4y)
 
