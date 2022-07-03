@@ -38,7 +38,7 @@
 
 ### Another possibility is that you did not run the installer while using an account with administrator privileges, you will need to run the installer with an account with administrator privileges.
 
-[![](https://i.postimg.cc/jdvSJjYR/6.png)](https://postimg.cc/WhFvBT4y)
+[![](https://i.postimg.cc/jjW7q79W/6.png)](https://postimg.cc/yJHdvk7B)
 
 ### If you have clicked the "Abort" or "Ignore" buttons then you will need to reinstall Hypetrigger Companion.
 
