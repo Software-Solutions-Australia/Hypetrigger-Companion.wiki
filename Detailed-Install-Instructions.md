@@ -40,5 +40,6 @@
 
 [![](https://i.postimg.cc/jdvSJjYR/6.png)](https://postimg.cc/WhFvBT4y)
 
+If you have clicked the "Abort" or "Ignore" buttons then you will need to reinstall Hypetrigger Companion.
 
 ***
