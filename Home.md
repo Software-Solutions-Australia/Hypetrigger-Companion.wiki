@@ -12,7 +12,7 @@ This page is an index where you can jump to the part of the instructions you wan
 ## INDEX:
 * [Detailed Install Instructions](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Detailed-Install-Instructions)
   - [Installer Troubleshooting](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Detailed-Install-Instructions#installer-troubleshooting)
-* [Launching Hypetrigger Companion & Settings Overview](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Launching-Hypetrigger-Companion-&-Detailed-Settings-Overview)
+* [Launching Hypetrigger Companion](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Launching-Hypetrigger-Companion-&-Detailed-Settings-Overview)
   - [Assign a Trigger Key](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Launching-Hypetrigger-Companion-&-Settings-Overview#2-assign-a-trigger-key)
 
 ***
