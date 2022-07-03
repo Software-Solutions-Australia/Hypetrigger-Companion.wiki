@@ -14,7 +14,7 @@
 
 ***
 
-## 2. Assign a trigger key.
+## 2. Assign a Trigger Key.
 
 ### 2.1. Right-click the Hypetrigger Companion icon and go to the "Assign Trigger Key" submenu. 
 
