@@ -30,6 +30,11 @@
 ## VIDEOS:
 
 * [About Hypetrigger & How to use it](https://www.youtube.com/watch?v=E_YLbu7cz4w)
+  - [Basic Usage Instructions](https://www.youtube.com/watch?v=E_YLbu7cz4w&t=37s)
+  - [Some Notes on Limitations](https://www.youtube.com/watch?v=E_YLbu7cz4w&t=137s)
+  - [Creating a Custom Config](https://www.youtube.com/watch?v=E_YLbu7cz4w&t=170s)
+  - [How to Trim Videos](https://www.youtube.com/watch?v=E_YLbu7cz4w&t=439s)
+  - [Final Notes & Troubleshooting](https://www.youtube.com/watch?v=E_YLbu7cz4w&t=595s)
 
 * Advanced Hypetrigger Usage (video coming soon!)
 
