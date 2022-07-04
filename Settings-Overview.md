@@ -76,7 +76,7 @@
 
 ***
 
-5.2. Next, go to the "Help" submenu and select the "Reset All Settings to Default" option. This will reset all Hypetrigger Companion settings to default and restart the program. The only setting not effected by this reset is the "Run on Windows Startup" setting.
+### 5.2. Next, go to the "Help" submenu and select the "Reset All Settings to Default" option. This will reset all Hypetrigger Companion settings to default and restart the program. The only setting not effected by this reset is the "Run on Windows Startup" setting.
 
 [![](https://i.postimg.cc/FRv9JzmZ/11.png)](https://postimg.cc/JyTwf1sD)
 
