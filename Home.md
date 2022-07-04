@@ -1,5 +1,4 @@
 # Welcome to the Hypetrigger Companion wiki!
-https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/_new
 
 [![](https://i.postimg.cc/JnLxJWy8/HTC.png)](https://postimg.cc/mcm7fJNp)
 
