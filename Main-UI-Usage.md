@@ -22,7 +22,7 @@
 
 ***
 
-### 2.2. You can click the "Copy to Clipboard" button on the right to copy the regex to the clipboard. This makes it easy to then paste the regex into the "Text / Regex" edit box in Hypetrigger. Another thing to note is that the Hypetrigger Companion main UI window will stay on top of other windows so that you can use the Text to Regex Tool without having to Alt+Tab between Hypetrigger and Hypetrigger Companion.
+### 2.2. You can click the "Copy to Clipboard" button on the right to copy the regex to the clipboard. This makes it easy to then paste the regex into the "Text/Regex" edit box in Hypetrigger. Another thing to note is that the Hypetrigger Companion main UI window will stay on top of other windows so that you can use the Text to Regex Tool without having to Alt+Tab between Hypetrigger and Hypetrigger Companion.
 
 [![](https://i.postimg.cc/s2HYjMWM/7.png)](https://postimg.cc/NyT9bfpt)
 
