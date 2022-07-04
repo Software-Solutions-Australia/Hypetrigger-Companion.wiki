@@ -77,7 +77,3 @@
 [![](https://i.postimg.cc/FRv9JzmZ/11.png)](https://postimg.cc/JyTwf1sD)
 
 ***
-
-**THIS GUIDE IS A WORK IN PROGRESS AND WILL BE COMPLETED SOON.**
-
-***
