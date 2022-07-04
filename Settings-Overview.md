@@ -28,6 +28,30 @@
 
 ***
 
+## 3. On-Screen-Display (OSD) Settings
+
+### 3.1. To change the OSD settings right click on the tray icon and go to the "Hypetrigger Companion Settings" submenu. Settings changed within this submenu will be remembered next time you launch Hypetrigger Companion.
+
+[![](https://i.postimg.cc/7LsC3SsV/6.png)](https://postimg.cc/WDZbjqPF)
+
+***
+
+### 3.2. Next, go to the "OSD Settings" submenu, here you can disable the OSD if you need to, although this option is likely not needed by most it is there for those that want to use Hypetrigger Companion only for it's other features without having to use the "Disable Hypetrigger Companion" option each time the program runs.
+
+[![](https://i.postimg.cc/VsbStrjq/7.png)](https://postimg.cc/w3gT8B4M)
+
+***
+
+### 3.3. To change the position of the OSD, go to the "OSD Position" submenu. Here you can choose the position of the Hypetrigger logo that appears when you press the assigned trigger key. This may be useful to change if the logo appears over the top of some UI, although the tensorflow detection in Hypetrigger should recognise the logo even over text and other UI this could also be used if detection isn't working as intended.
+
+[![](https://i.postimg.cc/wj3YtJNH/8.png)](https://postimg.cc/CRyQXRJ6)
+
+***
+
+### 3.4. To change the amount of time that the OSD stays on screen, go to the "OSD Time" submenu. Here you can choose the amount of time the Hypetrigger logo stays on screen after pressing the assigned trigger key. You can choose from "1 second", "2 seconds" or "3 seconds". The default is 2 seconds, however the tensorflow detection in Hypetrigger should detect the logo even when set to 1 second, and the option of 3 seconds is there in case you need it.
+
+***
+
 **THIS GUIDE IS A WORK IN PROGRESS AND WILL BE COMPLETED SOON.**
 
 ***
