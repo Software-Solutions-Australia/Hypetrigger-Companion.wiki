@@ -54,6 +54,20 @@
 
 ***
 
+## 4. Running Hypetrigger Automatically on Windows Startup. 
+
+### 4.1. To run Hypetrigger Companion automatically on Windows startup, go to the "Hypetrigger Companion Settings" submenu and select the "Run on Windows Startup" option.
+
+[![](https://i.postimg.cc/XXSBZ3H6/10.png)](https://postimg.cc/tnk4w0GB)
+
+***
+
+### 4.2. There will be a tick next to the "Run on Windows Startup" option when Hypetrigger Companion is set to run automatically on Windows Startup. You can disable automatically running on Windows startup by selecting the same option.
+
+[![](https://i.postimg.cc/7LsC3SsV/6.png)](https://postimg.cc/WDZbjqPF)
+
+***
+
 **THIS GUIDE IS A WORK IN PROGRESS AND WILL BE COMPLETED SOON.**
 
 ***
