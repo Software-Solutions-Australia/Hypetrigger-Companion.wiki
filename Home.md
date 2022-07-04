@@ -20,6 +20,7 @@ This page is an index where you can jump to the part of the instructions you wan
   - [Disabling the Trigger Key](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Settings-Overview#2-disabling-the-trigger-key)
   - [On-Screen-Display (OSD) Settings](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Settings-Overview#3-on-screen-display-osd-settings)
   - [Run Hypetrigger Companion Automatically on Windows Startup](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Settings-Overview#4-run-hypetrigger-automatically-on-windows-startup)
+  - [Settings Troubleshooting](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Settings-Overview#settings-troubleshooting)
 
 ***
 
