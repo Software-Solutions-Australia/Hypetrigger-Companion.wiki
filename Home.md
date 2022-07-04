@@ -31,6 +31,8 @@
 
 * [About Hypetrigger & How to use it](https://www.youtube.com/watch?v=E_YLbu7cz4w)
 
+* Advanced Hypetrigger Usage (video coming soon!)
+
 ***
 
 **THIS GUIDE IS A WORK IN PROGRESS AND WILL BE COMPLETED SOON.**
