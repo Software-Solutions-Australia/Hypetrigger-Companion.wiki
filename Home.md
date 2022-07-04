@@ -14,6 +14,9 @@
 
 * [Launching Hypetrigger Companion](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Launching-Hypetrigger-Companion)
 
+* [Main UI Usage](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Main-UI-Usage)
+  - 
+
 * [Settings Overview](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Settings-Overview)
   - [Assign a Trigger Key](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Settings-Overview#1-assign-a-trigger-key)
   - [Disabling the Trigger Key](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Settings-Overview#2-disabling-the-trigger-key)
