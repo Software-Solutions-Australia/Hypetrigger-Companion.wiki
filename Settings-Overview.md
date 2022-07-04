@@ -50,6 +50,8 @@
 
 ### 3.4. To change the amount of time that the OSD stays on screen, go to the "OSD Time" submenu. Here you can choose the amount of time the Hypetrigger logo stays on screen after pressing the assigned trigger key. You can choose from "1 second", "2 seconds" or "3 seconds". The default is 2 seconds, however the tensorflow detection in Hypetrigger should detect the logo even when set to 1 second, and the option of 3 seconds is there in case you need it.
 
+[![](https://i.postimg.cc/dVZSP9d7/9.png)](https://postimg.cc/JsmQjZpm)
+
 ***
 
 **THIS GUIDE IS A WORK IN PROGRESS AND WILL BE COMPLETED SOON.**
