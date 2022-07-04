@@ -35,7 +35,7 @@
   - [How to Trim Videos](https://www.youtube.com/watch?v=E_YLbu7cz4w&t=439s)
   - [Final Notes & Troubleshooting](https://www.youtube.com/watch?v=E_YLbu7cz4w&t=595s)
 
-* Advanced Hypetrigger Usage (video coming soon!)
+* Advanced Hypetrigger Usage (video coming soon and will include how to use Hypetrigger Companion!)
 
 ***
 
