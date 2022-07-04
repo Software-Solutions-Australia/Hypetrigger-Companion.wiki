@@ -20,3 +20,7 @@ This page is an index where you can jump to the part of the instructions you wan
   - [Disabling the Trigger Key](https://github.com/Software-Solutions-Australia/Hypetrigger-Companion/wiki/Settings-Overview#2-disabling-the-trigger-key)
 
 ***
+
+**THIS GUIDE IS A WORK IN PROGRESS AND WILL BE COMPLETED SOON.**
+
+***
