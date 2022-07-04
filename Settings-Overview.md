@@ -56,7 +56,7 @@
 
 ## 4. Running Hypetrigger Automatically on Windows Startup. 
 
-### 4.1. To run Hypetrigger Companion automatically on Windows startup, go to the "Hypetrigger Companion Settings" submenu and select the "Run on Windows Startup" option.
+### 4.1. To run Hypetrigger Companion automatically on Windows startup, right click on the Hypetrigger Companion tray icon and go to the "Hypetrigger Companion Settings" submenu and select the "Run on Windows Startup" option.
 
 [![](https://i.postimg.cc/XXSBZ3H6/10.png)](https://postimg.cc/tnk4w0GB)
 
@@ -65,6 +65,20 @@
 ### 4.2. There will be a tick next to the "Run on Windows Startup" option when Hypetrigger Companion is set to run automatically on Windows Startup. You can disable automatically running on Windows startup by selecting the same option.
 
 [![](https://i.postimg.cc/7LsC3SsV/6.png)](https://postimg.cc/WDZbjqPF)
+
+***
+
+## 5. Troubleshooting Settings. 
+
+### 5.1. If you have problems with settings you've changed or just need to reset them to their defaults you can reset all settings. Right click on the Hypetrigger Companion tray icon and go to the "Hypetrigger Companion Settings" submenu. 
+
+[![](https://i.postimg.cc/7LsC3SsV/6.png)](https://postimg.cc/WDZbjqPF)
+
+***
+
+5.2. Next, go to the "Help" submenu and select the "Reset All Settings to Default" option. This will reset all Hypetrigger Companion settings to default and restart the program. The only setting not effected by this reset is the "Run on Windows Startup" setting.
+
+[![](https://i.postimg.cc/FRv9JzmZ/11.png)](https://postimg.cc/JyTwf1sD)
 
 ***
 
