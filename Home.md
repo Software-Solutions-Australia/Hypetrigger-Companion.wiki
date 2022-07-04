@@ -28,7 +28,6 @@
 ***
 
 ## VIDEOS:
-
 * [About Hypetrigger & How to use it](https://www.youtube.com/watch?v=E_YLbu7cz4w)
   - [Basic Usage Instructions](https://www.youtube.com/watch?v=E_YLbu7cz4w&t=37s)
   - [Some Notes on Limitations](https://www.youtube.com/watch?v=E_YLbu7cz4w&t=137s)
@@ -37,6 +36,13 @@
   - [Final Notes & Troubleshooting](https://www.youtube.com/watch?v=E_YLbu7cz4w&t=595s)
 
 * Advanced Hypetrigger Usage (video coming soon!)
+
+***
+
+## LINKS:
+* [Hypetrigger Website](https://hypetrigger.io)
+
+* [Hypetrigger Discord](https://discord.gg/vCadVCzWM9)
 
 ***
 
